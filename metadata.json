@@ -1,0 +1,5 @@
+{
+  "name": "Copy of SOC-Intell: Threat Analyzer",
+  "description": "A professional Cyber Threat Intelligence (CTI) dashboard for SOC analysts. Analyzes raw indicators (IPs, Hashes, Domains) using Gemini to produce structured, actionable intelligence reports mapped to MITRE ATT&CK.",
+  "requestFramePermissions": []
+}
